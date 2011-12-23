@@ -4,7 +4,6 @@ Most of pie chart setting is covered in the [Basics tutorial](http://www.martins
 
 To use pie charts include these two namespaces:
 
-    #PHP
     use GoogleChartBundle\Chart\PieChart\PieChart;
     use GoogleChartBundle\Chart\PieChart\Arc;
 
@@ -12,7 +11,6 @@ To use pie charts include these two namespaces:
 
 Every arc in a pie chart is represented by a single value.
 
-    #PHP
     $chart = new PieChart(array('size' => '150x150'));
     $chart->addData(new Arc(40));
     $chart->addData(new Arc(60));
@@ -20,7 +18,6 @@ Every arc in a pie chart is represented by a single value.
 
 Eventually you can pass an array to `addData` with all arcs:
 
-    #PHP
     $chart = new PieChart(array('size' => '150x150'));
     $chart->addData(array(new Arc(40), new Arc(60, array('color' => 'BBBBBB')), new Arc(30)));
 
@@ -37,7 +34,6 @@ Orientation is set to `0` by default.
 
 and the same chart but this time with orientation set to `0.5`.
 
-    #PHP
     $chart->setOrientation(0.5);
 
 ![Pie chart with orientation](http://chart.googleapis.com/chart?cht=p&chs=150x150&chd=t:40,60,30&chtt=Orientation+0.5&chco=ffa909,26348c,4fc400&chp=0.5 "Pie chart with orientation")
@@ -46,7 +42,6 @@ and the same chart but this time with orientation set to `0.5`.
 
 Rendering 3D charts is also very simple. Just set `3d` option to true in the pie chart constructor or call `set3d($bool)`.
 
-    #PHP
     $chart->set3d(true);
     // or in the chart constructor
     $chart = new PieChart(array('3d' => true, 'legend' => true));
