@@ -6,7 +6,6 @@ Every chart that inherits class `AbstractAxisChart` has X and Y axis. Both axis 
 
 ![Default settings](http://chart.googleapis.com/chart?cht=lxy&chs=200x150&chd=t:-1|83,100,61,90,61,13,82,54,76,10,33,92,80,57,79,20,86,62,77,77&chtt=Default+settings&chxt=x,y&chxr=0,0,19|1,0,84&chco=ffa909&chg=33.33,33.33,3,3 "Default settings")
 
-    #PHP
     // These functions return the first 'x' axis or the first 'y', respectively.
     $chart->getXAxis();
     $chart->getYAxis();
@@ -16,7 +15,6 @@ Every chart that inherits class `AbstractAxisChart` has X and Y axis. Both axis 
 
 You can specify ranges for both axis.
 
-    #PHP
     $chart->addLine(new Line(array(4 => 50, 5 => 30, 7 => 30, 8 => 45, 10 => 20)));
     $chart->getXAxis()->setMin(-2)->setMax(12);
     $chart->getYAxis()->setMin(-20)->setMax(120);
@@ -54,13 +52,11 @@ The same chart just wider and a bit thiner:
 
 With functions `setBlocksY` and `setBlocksX` you can set how many blocks you want to render for each axis or disable the grid.
 
-    #PHP
     // Grid class supports chaining
     $chart->getGrid()->setBlocksY(5)->setBlocksX(4);
 
 ![Custom blocks count](http://chart.googleapis.com/chart?cht=lxy&chs=200x150&chd=t:-1|39,79,20,14,61,19,86,78,78,43,56,16,48,21,66,77,81,76,100,56&chtt=Custom+blocks+count&chxt=x,y&chxr=0,0,19&chco=ffa909&chg=25,20,3,3 "Custom blocks count")
 
-    #PHP
     // Disable grid for y axis
     $chart->getGrid()->setBlocksY(0);
 
