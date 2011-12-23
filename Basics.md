@@ -13,7 +13,6 @@ For better understanding of class inheritance you can check Developement section
 
 Lets begin with creating an instance of `LineChart` class:
 
-    #PHP
     use GoogleChartGenerator\Library\LineChart\LineChart;
     use GoogleChartGenerator\Library\LineChart\Line;
 
@@ -21,14 +20,12 @@ Lets begin with creating an instance of `LineChart` class:
 
 change it's size and title
 
-    #PHP
     $chart->setSize('800x200');
     $chart->setTitle('GoogleChartBundle tutorial');
     $chart->setLegend(true);
 
 alternatively you can set chart size and title in the chart constructor:
 
-    #PHP
     $chart = new LineChart(array('title' => 'GoogleChartGenerator tutorial', 'size' => '800x200', 'legend' => true));
 
 Every chart has these three options (size, title and legend) and every option has it's setter and getter method (for complete list of all public methods see the list bottom).
@@ -55,14 +52,12 @@ To set/get chart's title use `setTitle($title)` or `getTitle()` methods.
 
 Now we can add some values:
 
-    #PHP
     $chart->addLine(new Line(array(78,54,89,16,41,18,0,29,43,92,73,100,92,29,18,30,55,69,38,67)));
     
 Line object represents a single line. By passing an array to its contructor we set some y values. LineChart will automatically set array keys as x values (in this case numbers 0 - 19). LineCharts and Lines are deeper described in a special article.
 
 **Note**: Every data collection like Line object inherins `AbstractChartData` class that allows you to manipulate with collection's data in the same way as it was just an ordinary array.
 
-    #PHP
     $line = new Line(array(73,50,83,15,38,17,0,27);)
     foreach ($line as $x => $y) {
         // ...
@@ -76,7 +71,6 @@ Line object represents a single line. By passing an array to its contructor we s
     
 So lets add another line to our chart and change its color and width:
 
-    #PHP
     $line = new Line(array(58,46,45,58,51,40,46,55,44,60,55,60,60,48,46,51,47,60,48));
     $line->add(40); // adds a value to the end
     // format RRGGBB
@@ -88,20 +82,17 @@ So lets add another line to our chart and change its color and width:
 
 There's also alternative way of setting these options right in the class constructor.
 
-    #PHP
     $line = new Line(array(58,46,45,58,51,40,46,55,44,60,55,60,60,48,46,51,47,60,48,40),
                      array('color' => '8c579d', 'width' => 3));
 
 Finally add the last line (the blue one):
 
-    #PHP
     $chart->addLine(new Line(array(5=>52, 6=>32, 7=>36, 8=>61, 9=>53, 10=>24, 15=>59, 16=>29, 17=>5)));
 
 All charts have some predefined colors therefor we don't need to specify color for every single line.
 
 Here's complete source code for this chart in just four lines:
 
-    #PHP
     $chart = new LineChart(array('title' => 'GoogleChartBundle tutorial', 'size' => '800x200'));
     $chart->addLine(new Line(array(73,50,83,15,38,17,0,27,92,86,68,83,93,27,17,28,51,64,35,62)));
     $chart->addLine(new Line(array(58,46,45,58,51,40,46,55,44,60,55,60,60,48,46,51,47,60,48,40), array('color' => '8c579d', 'width' => 3)));
@@ -113,22 +104,20 @@ The simplest way to render a chart is calling `render` method that generates an 
 
 In PHP:
 
-    #PHP
+
     echo $chart->render();
 
 These both methods output:
 
-    #HTML
     <img src="http://chart.googleapis.com/chart?cht=lxy&chs=800x200&chd=t:-1|78,54,89,16,41,18,0,29,99,92,73,89,100,29,18,30,55,69,38,67|-1|62,49,48,62,55,43,49,59,47,65,59,65,65,52,49,55,51,65,52,43|5,6,7,8,9,10,15,16,17|56,34,39,66,57,26,63,31,5&chtt=GoogleChartBundle+tutorial&chxt=x,y&chco=ffa909,8c579d,26348c&chg=12.5,33.3,3,3&chls=1|3|1&chds=0,19,0,100,0,19,0,100,0,19,0,100" alt="GoogleChartBundle tutorial" title="GoogleChartBundle tutorial" width="800" height="200" />
 
 Eventually you can get just chart's URL by calling:
 
-    #PHP
     echo $chart->renderUrl();
 
 For debugging purposes you might find interesting method `debugUrl`. This method returns the same URL as `renderUrl` but it adds line breaks and some indentation for better readability:
 
-    #HTML
+
     http://chart.googleapis.com/chart
         ?cht=lxy
         &chs=800x200
