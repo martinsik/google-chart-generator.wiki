@@ -9,8 +9,10 @@ To use pie charts include these two namespaces:
 
 In this short example we'll make bar chart with 5 bars.
 
-    $chart = new BarChart();
-    $chart->addData(new Bar(array(20,30,60,40,10)));
+```php
+$chart = new BarChart();
+$chart->addData(new Bar(array(20,30,60,40,10)));
+```
 
 ![Bar chart default settings](http://chart.googleapis.com/chart?cht=bvg&chs=300x200&chd=t:20,30,60,40,10&chtt=Default+settings&chco=ffa909&chxt=x,y&chxr=0,0,4|1,0,60&chg=0,33.3,3,3 "Bar chart default settings")
 
