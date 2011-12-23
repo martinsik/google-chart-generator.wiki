@@ -2,7 +2,6 @@ Bar charts are very similar to line charts. By default bar charts are vertical a
 
 To use pie charts include these two namespaces:
 
-    #PHP
     use GoogleChartGenerator\Chart\BarChart\BarChart;
     use GoogleChartGenerator\Chart\BarChart\Bar;
 
@@ -10,7 +9,6 @@ To use pie charts include these two namespaces:
 
 In this short example we'll make bar chart with 5 bars.
 
-    #PHP
     $chart = new BarChart();
     $chart->addData(new Bar(array(20,30,60,40,10)));
 
@@ -22,7 +20,6 @@ When passing more bar collections to the same chart, bars will be automatically 
 
 Eventually, if you prefer stacked bar chart you can set it in the chart constructor.
 
-    #PHP
     $chart = new BarChart(array('stacked' => true));
     $chart->addData(new Bar(array(22,1,53,6,15,15)));
     $chart->addData(new Bar(array(40,40,47,14,41,22)));
@@ -35,7 +32,6 @@ Image output for these two data collections is:
 
 By default bar charts are vertical, but you can switch to horizontal chart by using `setPosition('horizontal')` or setting it right in the class constructor.
 
-    #PHP
     $chart = new BarChart(array('position' => 'horizontal'));
     // or
     $chart->setPosition('horizontal');
