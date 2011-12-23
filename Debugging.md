@@ -4,7 +4,6 @@ Chart definition (chart URL) consists of key => value pairs, like `chd=t:-1|46,1
 
 Every chart inherits `getUrlParts()` method and adds some chart specific key => value pairs. For example LineChart:
 
-    #PHP
     protected function getUrlParts() {
         return array_merge(
             parent::getUrlParts(),
