@@ -5,9 +5,9 @@ In this tutorial I'll show you step by step how to make a chart like this one:
 and demonstrate basic principles that are the same for all kinds of charts.   
 For better understanding of class inheritance you can check Developement section or for detailed descriptions of particular chart type see:
 
- - [Line chart](http://www.martinsikora.com/googlechartgenerator-line-chart "Line chart")
- - [Pie chart](http://www.martinsikora.com/googlechartgenerator-pie-chart "Pie chart")
- - [Bar chart](http://www.martinsikora.com/googlechartgenerator-bar-chart "Bar chart")
+ - [Line chart](https://github.com/martinsik/GoogleChartGenerator/wiki/Line-chart "Line chart")
+ - [Pie chart](https://github.com/martinsik/GoogleChartGenerator/wiki/Pie-chart "Pie chart")
+ - [Bar chart](https://github.com/martinsik/GoogleChartGenerator/wiki/Bar-chart "Bar chart")
 
 ###Defining a Chart
 
@@ -132,4 +132,4 @@ For debugging purposes you might find interesting method `debugUrl`. This method
 
 ###Axis and Grids
 
-Axis and grids are not common for all types of charts, that's why they're not covered in this tutorial. For more information see [Axis and Grids tutorial](http://www.martinsikora.com/googlechartgenerator-axis-and-grids "Axis and Grids tutorial").
+Axis and grids are not common for all types of charts, that's why they're not covered in this tutorial. For more information see [Axis and Grids tutorial](https://github.com/martinsik/GoogleChartGenerator/wiki/Axis-and-Grids "Axis and Grids tutorial").
