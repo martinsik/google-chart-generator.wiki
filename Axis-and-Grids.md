@@ -1,6 +1,6 @@
 ###Axis
 
-Supported by: [Line charts](http://www.martinsikora.com/googlechartgenerator-line-chart "Line charts"), [Bar charts](http://www.martinsikora.com/googlechartgenerator-bar-chart "Bar charts")
+Supported by: [Line charts](https://github.com/martinsik/GoogleChartGenerator/wiki/Line-chart "Line charts"), [Bar charts](https://github.com/martinsik/GoogleChartGenerator/wiki/Bar-chart "Bar charts")
 
 Every chart that inherits class `AbstractAxisChart` has X and Y axis. Both axis are automatically created in a chart's constructor. By default Y axis is set to the maximum value in all data collections, minimum is 0. X axis both minimum and maximum are automatic.
 
@@ -38,7 +38,7 @@ Althought, usually you use just two axis, Google Chart API allows you to use mor
 
 ###Grids
 
-Supported by: [Line charts](http://www.martinsikora.com/googlechartgenerator-line-chart "Line charts"), [Bar charts](http://www.martinsikora.com/googlechartgenerator-bar-chart "Bar charts")
+Supported by: [Line charts](https://github.com/martinsik/GoogleChartGenerator/wiki/Line-chart "Line charts"), [Bar charts](https://github.com/martinsik/GoogleChartGenerator/wiki/Bar-chart "Bar charts")
 
 Every chart that inherits class `AbstractAxisChart` has a grid. Every chart has always only one grid. By default, grid tries to devide chart into parts by around 100 pixels (depends on the chart size). 
 
