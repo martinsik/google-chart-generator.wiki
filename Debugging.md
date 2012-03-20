@@ -18,7 +18,7 @@ Every chart inherits `getUrlParts()` method and adds some chart specific key => 
 
 This class diagram illustrates class hierarchy and which url parts each class inherits and adds.
 
-![GoogleChartBundle - class hirearchy](http://www.martinsikora.com/web/uploads/assets/googlechartbundle-class-hierarchy.png "GoogleChartBundle - class hirearchy")
+![GoogleChartBundle - class hirearchy](http://www.martinsikora.com/articles/googlechartbundle-class-hierarchy.png "GoogleChartBundle - class hirearchy")
 
 ###Examples
 
@@ -32,7 +32,7 @@ Each script contains several different charts, each chart with four control link
 
 ###Unit Tests
 
-All unit tests are in the `GoogleChartGenerator\Develop\Test` directory.
+All unit tests are in the `GoogleChartGenerator\tests` directory.
 
 For more information on how to run tests see [PHPUnit documentation](http://www.phpunit.de "PHPUnit documentation").
 
