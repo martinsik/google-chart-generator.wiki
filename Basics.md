@@ -107,7 +107,7 @@ In PHP:
 
     echo $chart->render();
 
-These both methods output:
+This method outputs:
 
     <img src="http://chart.googleapis.com/chart?cht=lxy&chs=800x200&chd=t:-1|78,54,89,16,41,18,0,29,99,92,73,89,100,29,18,30,55,69,38,67|-1|62,49,48,62,55,43,49,59,47,65,59,65,65,52,49,55,51,65,52,43|5,6,7,8,9,10,15,16,17|56,34,39,66,57,26,63,31,5&chtt=GoogleChartBundle+tutorial&chxt=x,y&chco=ffa909,8c579d,26348c&chg=12.5,33.3,3,3&chls=1|3|1&chds=0,19,0,100,0,19,0,100,0,19,0,100" alt="GoogleChartBundle tutorial" title="GoogleChartBundle tutorial" width="800" height="200" />
 
